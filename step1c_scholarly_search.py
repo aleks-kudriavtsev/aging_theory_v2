@@ -30,7 +30,7 @@ from scholarly import scholarly, ProxyGenerator
 
 # --- Configuration: queries you asked for ---
 QUERY_VARIANTS = [
-    '"aging theory" review',
+    #'"aging theory" review',
     '"ageing theory" review',
     '"theories of aging" review',
     '"longevity theory" review',
@@ -328,7 +328,7 @@ def fetch_for_query(
         sleep_duration = random.uniform(delay_min, delay_max)
         time.sleep(sleep_duration)        
     total_elapsed = time.time() - start_t
-    print(f"Finished query: {query!r}. fetched={fetched}, filled={filled}, collected={len(all_records)}, elapsed={total_elapsed:.1f}s")
+    print(f"Finished query: {query!r}. fetched={fetched}, collected={len(all_records)}, elapsed={total_elapsed:.1f}s")
 
 
 # --- coordinator to run all queries and manage dedupe sets ---
